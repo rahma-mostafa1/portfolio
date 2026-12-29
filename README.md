@@ -1,5 +1,8 @@
 # CodeStart — Web Workshop Front-End Project
 
+**الموقع:** https://rahma-mostafa1.github.io/portfolio/
+**المستودع:** https://github.com/rahma-mostafa1/portfolio
+
 **إعداد:** Rahma Mostafa Kheiry — Information Technology (IT)
 
 ## 1. Project idea
